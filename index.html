@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Glory Donatus | Data Analyst & Biomedical Engineering Student</title>
+  <meta name="description" content="Glory Donatus - Professional Data Analyst specializing in SQL, Excel, and data visualization. View my portfolio and data analytics projects.">
+  <meta name="keywords" content="data analyst, SQL, Excel, data analytics, Glory Donatus, portfolio">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- Custom CSS for Responsive Hero -->
+  <style>
+    /* Responsive Hero Image */
+    #hero {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      min-height: 600px;
+      overflow: hidden;
+    }
+
+    #hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image: url('assets/img/hero-bg.jpg');
+      background-position: center center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      z-index: 0;
+    }
+
+    #hero::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.4);
+      z-index: 1;
+    }
+
+    #hero .container {
+      position: relative;
+      z-index: 2;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #hero h2 {
+      color: white;
+      font-size: 3.5rem;
+      font-weight: 700;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+      margin-bottom: 20px;
+    }
+
+    #hero p {
+      color: white;
+      font-size: 1.5rem;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+      margin-bottom: 30px;
+    }
+
+    /* Adjust for smaller screens */
+    @media (max-width: 1200px) {
+      #hero::before {
+        background-position: center center;
+      }
+    }
+
+    @media (max-width: 768px) {
+      #hero {
+        min-height: 500px;
+      }
+
+      #hero h2 {
+        font-size: 2.5rem;
+      }
+
+      #hero p {
+        font-size: 1.2rem;
+      }
+    }
+
+    @media (max-width: 576px) {
+      #hero::before {
+        background-position: 60% center;
+      }
+
+      #hero h2 {
+        font-size: 2rem;
+      }
+
+      #hero p {
+        font-size: 1rem;
+      }
+    }
+
+    /* Portfolio Section Styles */
+    .portfolio-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      height: 100%;
+      background: white;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .portfolio-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .portfolio-icon {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 20px;
+      background: linear-gradient(135deg, #00d4bd 0%, #00b8a3 100%);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.3s ease;
+    }
+
+    .portfolio-item:hover .portfolio-icon {
+      transform: scale(1.1) rotate(5deg);
+    }
+
+    .portfolio-icon i {
+      font-size: 2.5rem;
+      color: white;
+    }
+
+    .portfolio-info h4 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 15px;
+      color: #333;
+    }
+
+    .portfolio-info p {
+      color: #666;
+      font-size: 0.95rem;
+      margin-bottom: 15px;
+      line-height: 1.6;
+    }
+
+    .portfolio-info .btn-view {
+      display: inline-block;
+      padding: 8px 20px;
+      background: #00d4bd;
+      color: white;
+      border-radius: 25px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: background 0.3s ease;
+    }
+
+    .portfolio-info .btn-view:hover {
+      background: #00b8a3;
+    }
+
+    .portfolio-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 15px;
+      justify-content: center;
+    }
+
+    .portfolio-tag {
+      background: #f0f0f0;
+      padding: 4px 12px;
+      border-radius: 15px;
+      font-size: 0.85rem;
+      color: #555;
+    }
+
+    /* Icon color variations */
+    .portfolio-item:nth-child(1) .portfolio-icon {
+      background: linear-gradient(135deg, #00d4bd 0%, #00b8a3 100%);
+    }
+
+    .portfolio-item:nth-child(2) .portfolio-icon {
+      background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+    }
+
+    .portfolio-item:nth-child(3) .portfolio-icon {
+      background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    }
+
+    .portfolio-item:nth-child(4) .portfolio-icon {
+      background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+    }
+
+    .portfolio-item:nth-child(5) .portfolio-icon {
+      background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+    }
+
+    .portfolio-item:nth-child(6) .portfolio-icon {
+      background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+    }
+  </style>
+
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center light-background sticky-top">
+    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <h1 class="sitename">Glory</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <div class="header-social-links">
+        <a href="https://wa.me/2347080370068" class="twitter"><i class="bi bi-whatsapp"></i></a>
+        <a href="https://www.instagram.com/glo_ry969?igsh=MWJic2JpeTlpczQ3OA==" class="instagram"><i class="bi bi-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/glory-donatus-89a26a376?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="linkedin"><i class="bi bi-linkedin"></i></a>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section d-flex align-items-center">
+
+      <div class="container text-center" data-aos="zoom-out" data-aos-delay="100">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <h2>Glory Donatus</h2>
+            <p>I'm a professional Data Analyst & Biomedical Engineering Student</p>
+            <a href="about.html" class="btn-get-started">About Me</a>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Portfolio</h2>
+        <p>Download my data analytics projects and work samples</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <!-- Portfolio Item 1 -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="portfolio-item">
+              <div class="portfolio-icon">
+                <i class="bi bi-file-earmark-arrow-down-fill"></i>
+              </div>
+              <div class="portfolio-info">
+                <h4>Project 1</h4>
+                <div class="portfolio-tags">
+                  <span class="portfolio-tag">Data Analysis</span>
+                </div>
+                <p>Click to download project file.</p>
+                <a href="https://www.mediafire.com/file/rnkppyo80clcchw/Portfolio+project.sql/file" target="_blank" class="btn-view">Download <i class="bi bi-download"></i></a>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Portfolio Item 2 -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="portfolio-item">
+              <div class="portfolio-icon">
+                <i class="bi bi-file-earmark-arrow-down-fill"></i>
+              </div>
+              <div class="portfolio-info">
+                <h4>Project 2</h4>
+                <div class="portfolio-tags">
+                  <span class="portfolio-tag">Data Analysis</span>
+                </div>
+                <p>Click to download project file.</p>
+                <a href="https://www.mediafire.com/file/ua616j560x3v2gp/query+result.csv/file" target="_blank" class="btn-view">Download <i class="bi bi-download"></i></a>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Section -->
+
+    <!-- Call to Action Section -->
+    <section id="cta" class="cta section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-8">
+            <h2>Ready to Work Together?</h2>
+            <p>I'm available for freelance data analytics projects. Let's transform your data into actionable insights.</p>
+            <a href="services.html" class="cta-btn">View Services</a>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Call to Action Section -->
+
+  </main>
+
+  <footer id="footer" class="footer light-background">
+
+    <div class="container">
+      <div class="copyright text-center ">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Glory</strong> <span>All Rights Reserved<br></span></p>
+      </div>
+      <div class="social-links d-flex justify-content-center">
+        <a href="https://wa.me/2347080370068"><i class="bi bi-whatsapp"></i></a>
+        <a href="https://www.instagram.com/glo_ry969?igsh=MWJic2JpeTlpczQ3OA=="><i class="bi bi-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/glory-donatus-89a26a376?utm_source=share_via&utm_content=profile&utm_medium=member_android"><i class="bi bi-linkedin"></i></a>
+      </div>
+      <div class="credits">
+        Designed by <a href="https://wa.me/2348138582078">Ibeawuchi CN</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
